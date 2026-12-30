@@ -6,15 +6,25 @@
 
 ---
 
-### 🇵🇹 Sobre mim
-Antes de entrar no desenvolvimento de software, construí uma base sólida fora da área tech — tanto no **Brasil** (em funções administrativas e de **Recursos Humanos**, onde concluí a graduação em Gestão de Recursos Humanos em 2016) como em **Portugal** (em operações industriais e logística, incluindo **Coindu**, **Primor Charcutaria Prima** e, desde 2025, **TMG Automotive** em Famalicão). Essa vivência ensinou-me rastreabilidade, controlo de processos, definição de prioridades e disciplina sob pressão.
+🇵🇹 Sobre mim
 
-A transição para tecnologia está a ganhar corpo no **IPCA** (em Desenvolvimento Web Multimédia, em Famalicão), conciliando trabalho com lógica em **C**, **POO em C#**, **SQL**, **HTML**, **CSS**, **Bootstrap** e **JavaScript**. Hoje procuro uma oportunidade de estágio em **Desenvolvimento Web, Full Stack ou Backend** para aplicar o que tenho construído na prática.
+Profissional em transição de carreira para o desenvolvimento de software, atualmente a estudar Desenvolvimento Web e Multimédia no IPCA, em Famalicão.
 
-### 🇬🇧 About me
-Before moving into software development, I built a solid background outside tech—across **Brazil** (in administrative and **HR** roles, graduating in Human Resources Management in 2016) and **Portugal** (in industrial operations and logistics, including **Coindu**, **Primor Charcutaria Prima**, and, since 2025, **TMG Automotive** in Famalicão). That experience gave me traceability, process control, prioritization, and discipline under pressure.
+Trago uma experiência profissional diversificada, construída no Brasil, nas áreas administrativa e de Recursos Humanos, e em Portugal, nos setores industrial e logístico, com passagem pela Coindu, Primor Charcutaria Prima e TMG Automotive. Esse caminho me permitiu desenvolver habilidades em gestão de processos, rastreabilidade, organização, resolução de problemas e trabalho sob pressão.
 
-My shift into tech is taking shape through **Web Development and Multimedia** at **IPCA** (Famalicão), balancing work with **C**, **OOP in C#**, **SQL**, **HTML**, **CSS**, **Bootstrap**, and **JavaScript**. I'm currently looking for an internship in **Web, Full Stack, or Backend Development**.
+Atualmente, estou a consolidar os meus conhecimentos em, Programação Orientada a Objetos com C#, SQL, HTML, CSS, Bootstrap e JavaScript, conciliando a formação acadêmica com a atividade profissional.
+
+Procuro uma oportunidade de estágio em Desenvolvimento Web, Backend ou Full Stack,onde possa aplicar os conhecimentos adquiridos, contribuir para projetos reais e continuar um evoluir profissionalmente como programador de software.
+
+🇬🇧 About Me
+
+Currently transitioning into software development and studying Web and Multimedia Development at IPCA, in Famalicão, Portugal.
+
+I have a diverse professional background, having worked in administrative and Human Resources roles in Brazil, as well as in industrial operations and logistics in Portugal, including at Coindu, Primor Charcutaria Prima, and TMG Automotive. These experiences have helped me develop strong skills in process management, traceability, organisation, problem-solving, and working under pressure.
+
+I am currently developing my technical skills in Object-Oriented Programming with C#, SQL, HTML, CSS, Bootstrap, and JavaScript, while balancing my studies with professional responsibilities.
+
+I am looking for an internship opportunity in Web Development, Backend Development, or Full Stack Development, where I can apply my knowledge, contribute to real-world projects, and continue growing as a software developer.
 
 ---
 
